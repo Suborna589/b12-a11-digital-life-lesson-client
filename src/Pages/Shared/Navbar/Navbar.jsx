@@ -1,5 +1,5 @@
 import React from 'react';
-import { NavLink } from 'react-router';
+import { Link, NavLink } from 'react-router';
 import Logo from '../../../Components/Logo/Logo';
 
 const Navbar = () => {
@@ -32,7 +32,7 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    <a className="btn btn-primary">Sign In</a>
+    <Link to={'/login'} className="btn btn-primary">Sign In</Link>
   </div>
 </div>
             
